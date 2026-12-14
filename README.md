@@ -1,10 +1,10 @@
 # GUÍA BÁSICA DE GIT  
-[![GitHub release](https://img.shields.io/github/release/KamiKeys/guia-git-basica.svg)]()
-[![GitHub last commit](https://img.shields.io/github/last-commit/KamiKeys/guia-git-basica.svg)]()
-[![GitHub issues](https://img.shields.io/github/issues/KamiKeys/guia-git-basica.svg)]()
-[![GitHub stars](https://img.shields.io/github/stars/KamiKeys/guia-git-basica.svg)]()
-[![GitHub forks](https://img.shields.io/github/forks/KamiKeys/guia-git-basica.svg)](https://github.com/KamiKeys/guia-git-basica/network)
-[![GitHub license](https://img.shields.io/github/license/KamiKeys/guia-git-basica.svg)](https://github.com/KamiKeys/guia-git-basica/blob/master/LICENSE)  
+[![GitHub release](https://img.shields.io/github/release/ren-mura/guia-git-basica.svg)]()
+[![GitHub last commit](https://img.shields.io/github/last-commit/ren-mura/guia-git-basica.svg)]()
+[![GitHub issues](https://img.shields.io/github/issues/ren-mura/guia-git-basica.svg)]()
+[![GitHub stars](https://img.shields.io/github/stars/ren-mura/guia-git-basica.svg)]()
+[![GitHub forks](https://img.shields.io/github/forks/ren-mura/guia-git-basica.svg)](https://github.com/ren-mura/guia-git-basica/network)
+[![GitHub license](https://img.shields.io/github/license/ren-mura/guia-git-basica.svg)](https://github.com/ren-mura/guia-git-basica/blob/master/LICENSE)  
 
 ## Índice    
 1. [Introducción](#id1)
@@ -49,13 +49,13 @@ Una vez se añaden los ficheros o modificaciones y queremos que esos cambios que
 `git commit -m "" -m ""` → En este caso no aparece el editor, y ponemos el comentario dentro de las "". El primer `-m` es para un título y el segundo para la explicación detallada. Anque se puede poner solo un `-m`.  
 
 Al hacer un commit SIEMPRE se pone un mini texto de hasta 50 caracteres para explicar el commit en cuestión y luego otro más extendido (opcional):  
-![git commit -m "texto corto" -m "texto largo"](https://raw.githubusercontent.com/KamiKeys/guia-git-basica/master/images/image3.png) 
+![git commit -m "texto corto" -m "texto largo"](https://raw.githubusercontent.com/ren-mura/guia-git-basica/master/images/image3.png) 
 
 **Add y commit directamente**:  
 El siguiente comando es un add y un commit directamente:  
-![git commit -am fichero](https://raw.githubusercontent.com/KamiKeys/guia-git-basica/master/images/image4.png)  
+![git commit -am fichero](https://raw.githubusercontent.com/ren-mura/guia-git-basica/master/images/image4.png)  
 Otro ejemplo:  
-![git commit -am fichero](https://raw.githubusercontent.com/KamiKeys/guia-git-basica/master/images/image5.png)  
+![git commit -am fichero](https://raw.githubusercontent.com/ren-mura/guia-git-basica/master/images/image5.png)  
 
 Esto solo funciona si antes hemos añadido el fichero bajo el control de versiones, no podemos hacer un `-am` nada más crearlo.  
 
@@ -75,12 +75,12 @@ En este fichero deben indicarse las rutas de los ficheros y/o carpetas que quera
 **Arreglar un commit:**  
 `git commit --amend` → Elimina el último commit  
 `git commit --amend -m ”comentario”` → Sobreescribe del tirón el último commit  
-![git commit --amend -m "explicacion"](https://raw.githubusercontent.com/KamiKeys/guia-git-basica/master/images/image1.png)
+![git commit --amend -m "explicacion"](https://raw.githubusercontent.com/ren-mura/guia-git-basica/master/images/image1.png)
 
 **NOTA:** `git add *letras` de algo por ejemplo (`git add *cs` → añade todo lo que termine en cs)  
 **NOTA:** En la carpeta `.git` existen los siguientes archivos(dentro de `config` se pueden ver datos como con el comando `git config -l`):  
 
-![ls](https://raw.githubusercontent.com/KamiKeys/guia-git-basica/master/images/image6.png)  
+![ls](https://raw.githubusercontent.com/ren-mura/guia-git-basica/master/images/image6.png)  
 `git reset HEAD clase2.cs` → Sirve para quitar un archivo.  
 `git reflog` → Para ver todas las páginas y sha1.  
 `git reset` y las primeras letras de **sha1** sin decir el modo, por defecto es --mixed.  
@@ -98,7 +98,7 @@ Se puede poner el sha1 para un commit específico, o poner `HEAD@{1}` para volve
 
 ## Repositorios Remotos<a name="id3"></a>  
 
-![git init --bare](https://raw.githubusercontent.com/KamiKeys/guia-git-basica/master/images/image7.png)
+![git init --bare](https://raw.githubusercontent.com/ren-mura/guia-git-basica/master/images/image7.png)
 
 `git init --bare` → Inicializa como repositorio remoto.  
 `git clone` → Clona el repositorio.  
